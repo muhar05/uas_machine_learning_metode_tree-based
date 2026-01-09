@@ -28,7 +28,7 @@ uas/
 │   └── 03_analisis.ipynb # Part 3: Analysis & conclusions
 ├── src/                   # Source code (if any)
 ├── reports/              # Final report and documentation
-│   └── LAPORAN_UAS_ML.md # Final report in Markdown
+│   └── LAPORAN_UAS_ML.pdf # Final report in Markdown
 ├── README.md            # This file
 ├── requirements.txt     # Python dependencies
 └── CHECKLIST.md        # Submission checklist
@@ -121,10 +121,9 @@ This project demonstrates:
 
 ## 👨‍🎓 Author Information
 
-**[Your Name]**  
-**NIM:** [Your Student ID]  
-**Class:** [Your Class]  
-**Email:** [Your Email]
+**Muhar Ferdiansyah**  
+**NIM:** 231011401057  
+**Class:** 05TPLE005
 
 ## 📞 Contact & Repository
 
